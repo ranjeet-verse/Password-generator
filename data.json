@@ -1,0 +1,22 @@
+{
+    "qwerty": {
+        "email": "example@gmail.com",
+        "password": "K#EFcIoO7r%6"
+    },
+    "amazon": {
+        "email": "example@gmail.com",
+        "password": "WAfY8*Vk46*P1I"
+    },
+    "reddit": {
+        "email": "example@gmail.com",
+        "password": "YZV3p1X!TgsZ)"
+    },
+    "ebay": {
+        "email": "example@gmail.com",
+        "password": "dZby3!!#)5W23yGn"
+    },
+    "gmail": {
+        "email": "example@gmail.com",
+        "password": ")STQ4!(fRu86lPDR%"
+    }
+}
